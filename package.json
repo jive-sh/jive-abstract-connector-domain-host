@@ -3,7 +3,7 @@
   "license": "MIT",
   "name": "jive-abstract-connector-domain-host",
   "description": "The Jive abstract for domain hosts: zones and records. A connector of one is a Convex component exposing the functions this contract names.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "type": "module",
   "peerDependencies": {
     "convex": "^1.48.0",
@@ -11,7 +11,7 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "jive-abstract-connector": "^0.7.0"
+    "jive-abstract-connector": "^0.8.0"
   },
   "devDependencies": {
     "@types/bun": "^1.3.14",
